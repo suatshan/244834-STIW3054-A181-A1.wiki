@@ -11,7 +11,7 @@ Read data from a table of a website. Convert/write the data from the table to a 
 
 **Class Diagram**
 
-![](https://github.com/suatshan/244834_STIW3054_A181/blob/master/firstAssignment/uml.jpg)
+![](https://github.com/suatshan/244834-STIW3054-A181-A1/blob/master/firstAssignment/uml.png)
 
 **Presentation link**
 [Presentation](https://www.youtube.com/watch?v=xjU-JDYT048&feature=youtu.be)
